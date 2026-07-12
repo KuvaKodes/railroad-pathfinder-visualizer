@@ -43,7 +43,7 @@ command-line arguments (both must be full city names from `rrNodeCity.txt`, e.g.
 `Phoenix`, `Atlanta`, `Washington DC`, `Ciudad Juarez`):
 
 ```bash
-python3 "2 Vardhan Kushaan train_routes.py" Phoenix Atlanta
+python3 "train_routes.py" Phoenix Atlanta
 ```
 
 This will:
@@ -57,7 +57,7 @@ City names with spaces (like `Washington DC` or `Ciudad Juarez`) should be passe
 single quoted argument, e.g.:
 
 ```bash
-python3 "2 Vardhan Kushaan train_routes.py" "Washington DC" "St Louis"
+python3 "train_routes.py" "Washington DC" "St Louis"
 ```
 
 ## Data
@@ -92,4 +92,4 @@ Goel" in its own comments, and `distanceDemo.py` is the same great-circle-distan
 function used as the starting point for the `calcd` function in the main project script.
 They're kept here because the main script builds directly on the ideas they demonstrate,
 but they should not be read as part of the original project work — only the main script
-(`2 Vardhan Kushaan train_routes.py`) is the actual project deliverable.
+(`train_routes.py`) is the actual project deliverable.
